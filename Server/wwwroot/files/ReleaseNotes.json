@@ -1,5 +1,29 @@
 ﻿[
   {
+    "Version": "2.1.0",
+    "ReleaseDate": "July 14, 2026",
+    "IsLatest": true,
+    "NewFeatures": [
+      "Added configurable presets with map and spawn multipliers",
+      "Added deterministic, distance-sorted spawn selection with directional bias and weighted scav placement",
+      "Added client-driven PMC wave scheduling, runtime caps, and configurable scav spawn budgets",
+      "Added a scav spawn rate limiter and per-map marksman limits",
+      "Added boss rotation and roaming Goons, Raider, and Rogue squad presets"
+    ],
+    "Changes": [
+      "Retuned PMC, scav, boss, Lighthouse, and Insanity preset defaults",
+      "Anchored scav travel direction to each bot's initial spawn position",
+      "Added configurable marksman spawn timing"
+    ],
+    "BugFixes": [
+      "Resolved marksman spawns being disabled with starting scavs or a zero scav cap",
+      "Resolved boss performance caps not being applied",
+      "Resolved spawn points becoming exhausted across a raid",
+      "Resolved PMC cap, wave scheduling, map index, and configuration deserialization issues"
+    ],
+    "KnownIssues": []
+  },
+  {
     "Version": "2.0.18",
     "ReleaseDate": "April 27, 2026",
     "IsLatest": false,
